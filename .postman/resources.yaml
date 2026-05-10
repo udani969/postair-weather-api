@@ -1,0 +1,8 @@
+# Use this workspace to collaborate
+workspace:
+  id: da17bfbb-e330-4988-a8eb-c2a0640cfda3
+
+localResources:
+  specs:
+    - ..\api-docs\postair-openapi-3_1.json
+    - ..\api-docs\postair-openapi-3_1.yaml
